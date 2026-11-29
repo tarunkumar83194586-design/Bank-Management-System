@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Tarun Yadav",
+        "age": 19,
+        "email": "Tarunyadav787@gmail.com",
+        "contact": "9612584894",
+        "pin": "8963",
+        "account": "24138844620",
+        "balance": 1130000.0
+    },
+    {
+        "name": "Tarun sing",
+        "age": 29,
+        "email": "tarungmailjiodjfi",
+        "contact": "9856962586",
+        "pin": 4526,
+        "account": "04126690290",
+        "balance": 125950.0
+    },
+    {
+        "name": "Alok sing",
+        "age": 20,
+        "email": "Alok@gmail.com",
+        "contact": "9612856933",
+        "pin": 8998,
+        "account": "97607116387",
+        "balance": 40000.0
+    },
+    {
+        "name": "Shivam ray",
+        "age": 19,
+        "email": "shivam@gmail.com",
+        "contact": "9856253648",
+        "pin": "7852",
+        "account": "99869496635",
+        "balance": 0
+    }
+]

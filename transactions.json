@@ -1,0 +1,100 @@
+[
+    {
+        "date": "29 Nov 2026, 02:28 PM",
+        "type": "Deposit",
+        "account": "4620",
+        "amount": 80000.0,
+        "balance": 1080000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:29 PM",
+        "type": "Deposit",
+        "account": "4620",
+        "amount": 50000.0,
+        "balance": 1130000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:29 PM",
+        "type": "Deposit",
+        "account": "4620",
+        "amount": 50000.0,
+        "balance": 1180000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:29 PM",
+        "type": "Deposit",
+        "account": "4620",
+        "amount": 50000.0,
+        "balance": 1230000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:30 PM",
+        "type": "Deposit",
+        "account": "0290",
+        "amount": 90950.0,
+        "balance": 185950.0
+    },
+    {
+        "date": "29 Nov 2026, 02:31 PM",
+        "type": "Deposit",
+        "account": "6387",
+        "amount": 10000.0,
+        "balance": 60000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:31 PM",
+        "type": "Deposit",
+        "account": "6387",
+        "amount": 10000.0,
+        "balance": 70000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:31 PM",
+        "type": "Withdrawal",
+        "account": "6387",
+        "amount": 10000.0,
+        "balance": 60000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:31 PM",
+        "type": "Withdrawal",
+        "account": "6387",
+        "amount": 10000.0,
+        "balance": 50000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:31 PM",
+        "type": "Withdrawal",
+        "account": "6387",
+        "amount": 10000.0,
+        "balance": 40000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:32 PM",
+        "type": "Withdrawal",
+        "account": "0290",
+        "amount": 10000.0,
+        "balance": 175950.0
+    },
+    {
+        "date": "29 Nov 2026, 02:32 PM",
+        "type": "Withdrawal",
+        "account": "0290",
+        "amount": 50000.0,
+        "balance": 125950.0
+    },
+    {
+        "date": "29 Nov 2026, 02:33 PM",
+        "type": "Withdrawal",
+        "account": "4620",
+        "amount": 50000.0,
+        "balance": 1180000.0
+    },
+    {
+        "date": "29 Nov 2026, 02:33 PM",
+        "type": "Withdrawal",
+        "account": "4620",
+        "amount": 50000.0,
+        "balance": 1130000.0
+    }
+]
