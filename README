@@ -1,0 +1,36 @@
+# Nova Bank Management System
+
+This is an updated version of the existing Streamlit app. It preserves the existing `data.json` account format and continues to use `transactions.json` for transaction history.
+
+## Run on Windows
+
+1. Keep your existing `data.json` in the same folder as `app.py`. Do not replace it with an empty file if it already contains your customer records.
+2. Install dependencies:
+
+   ```powershell
+   py -m pip install -r requirements.txt
+   ```
+
+3. Optional but recommended: create `.streamlit/secrets.toml` using `.streamlit/secrets.toml.example` and change the admin credentials.
+4. Start the app:
+
+   ```powershell
+   py -m streamlit run app.py
+   ```
+
+## Demo login
+
+- Username: `admin`
+- Password: `ChangeMe123!`
+
+Change these before sharing the app. You can configure them in `.streamlit/secrets.toml` or with the environment variables `BANK_ADMIN_USERNAME` and `BANK_ADMIN_PASSWORD`.
+
+## Data files
+
+- `data.json` stores the accounts in the original list-of-dictionaries format.
+- `transactions.json` is created automatically when the first deposit or withdrawal is recorded.
+- Customer deletion does not erase historical transactions.
+
+## Notes
+
+This is an educational local demo, not production banking software. Account PINs remain in the existing JSON format and are not encrypted. Do not use real customer or financial information.
